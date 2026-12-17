@@ -3,6 +3,8 @@
 Dataset: **Titanic - Machine Learning from Disaster** (Kaggle), file `train.csv`, saved here as `titanic_raw.csv`.
 891 passengers, 12 columns. It has missing values (`Age` 177, `Cabin` 687, `Embarked` 2), so it needs cleaning.
 
+The finished report is `titanic_dashboard.pbix` (open it with Power BI Desktop).
+
 ## 1. Cleaning with pandas
 
 ```bash
@@ -40,8 +42,9 @@ What option 2 does:
    To keep the groups in age order: select `GrupoEdad` in the Data pane → **Column tools → Sort by column → OrdenEdad**.
 7. **Donut chart**: Legend `Superviviente`, Values `Pasajeros`.
 8. **Stacked column chart**: X-axis `Puerto`, Y-axis `Pasajeros`, Legend `Clase`.
-9. **Slicers**: `Clase`, `Sexo` and `Puerto` (Style *Tile*). They filter every visual.
-10. Title with **Insert → Text box**, arrange everything and **File → Save as** `titanic_dashboard.pbix` here.
+9. **Slicers**: `Clase`, `Sexo` and `Puerto` (list with checkboxes, in a column on the right). They filter every visual,
+   e.g. ticking *3ª clase* gives 491 passengers, 119 survivors and 24.2%.
+10. Title with **Insert → Text box** ("DASHBOARD TITANIC"), arrange everything and **File → Save as** `titanic_dashboard.pbix` here.
 
 ## Expected results
 
